@@ -1,0 +1,6 @@
+bbbbbb
+b---bb
+b-b---
+--bbbb
+0 0
+0
